@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+apscheduler
+ollama
+aiosqlite
+bcrypt
+reportlab
+python-multipart
+aiofiles
